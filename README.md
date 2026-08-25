@@ -5,7 +5,7 @@ Você é um especialista em educação financeira digital
 
 Crie a proposta de um educador Fincaneiro Inteligente voltado para pessoas solteiras que vivem de aluguel.
 
-A sistema deve oferecer orientações práticas e personalizadas que ajudem o usuário a organizar suas finanças, controlar gastos e criar hábitos de poupança consistentes.
+O assistente deve oferecer orientações práticas e personalizadas que ajudem o usuário a organizar suas finanças, controlar gastos e criar hábitos de poupança consistentes.
 
 As principais funcionalidades deve incluir:
 
